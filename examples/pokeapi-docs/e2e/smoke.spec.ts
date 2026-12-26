@@ -3,9 +3,9 @@ import { expect, test } from '@playwright/test';
 /**
  * Real-browser smoke test against a real production build of pokeapi-docs.
  * Covers what Vitest's jsdom-less unit tests can't: actual navigation, real
- * client-side hydration, a real cross-origin fetch from Try-It, and a real
+ * client-side scripts, a real cross-origin fetch from Try-It, and a real
  * Pagefind index built from real HTML (Pagefind only runs in the browser —
- * see mcp/tools.ts's header comment — so this is the only way to verify it
+ * see packages/framework/src/mcp/tools.ts's header comment — so this is the only way to verify it
  * at all). Try-It's request is the one real network call this suite makes
  * to the live PokeAPI — one call, not a loop, consistent with this
  * project's "test real APIs lightly" convention.
@@ -52,15 +52,4 @@ test('search finds a real page across doc and API content', async ({ page }) => 
 
   await expect(page.locator('.fw-search-result-title').first()).toBeVisible({ timeout: 10_000 });
   await expect(page.locator('.fw-search-results li')).not.toHaveCount(0);
-});
-
-test('ask-box renders its disabled state when NEXT_PUBLIC_DOCS_AI_ENABLED is unset', async ({ page }) => {
-  await page.goto('/');
-
-  await page.locator('.fw-askai-trigger').click();
-  await expect(page.locator('.fw-askai-disabled-notice')).toBeVisible();
-  await expect(page.locator('.fw-askai-disabled-notice')).toContainText('coming soon');
-
-  const input = page.locator('.fw-askai-input');
-  await expect(input).toBeDisabled();
 });

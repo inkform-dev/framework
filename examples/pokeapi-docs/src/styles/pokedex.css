@@ -1,0 +1,58 @@
+/*
+ * Pokédex red, white and slate, and hard-offset shadows, over the galley
+ * theme, which the header and sidebar layout comes from.
+ */
+
+/* ── Light mode (default) ────────────────────────────────────────────────── */
+:root {
+  /* Surfaces */
+  --fw-bg: #ffffff;
+  --fw-bg-subtle: #f8f9fb;
+  --fw-fg: #0f172a;
+  --fw-muted: #64748b;
+  --fw-border: #e2e8f0;
+  --fw-border-strong: #cbd5e1;
+  --fw-card: #ffffff;
+  --fw-card-hover: #f8f9fb;
+  --fw-code-bg: #f1f5f9;
+  --fw-kbd-bg: #eef2f7;
+
+  /* Brand — Pokédex red */
+  --fw-primary: #dc2626;
+  --fw-primary-fg: #ffffff;
+  --fw-primary-subtle: rgba(220, 38, 38, 0.08);
+
+  /* Shape */
+  --fw-radius: 8px;
+  --fw-radius-sm: 6px;
+
+  /* Shadows — hard offset, minimal blur (per ui-guardrails) */
+  --fw-shadow: 2px 2px 0 rgba(15, 23, 42, 0.06);
+  --fw-shadow-lg: 4px 4px 0 rgba(15, 23, 42, 0.08);
+  --fw-ring: 0 0 0 3px rgba(220, 38, 38, 0.28);
+}
+
+/* ── Dark mode ───────────────────────────────────────────────────────────── */
+html.dark {
+  /* True near-black surfaces */
+  --fw-bg: #0a0a0b;
+  --fw-bg-subtle: #111114;
+  --fw-fg: #e8eaf0;
+  --fw-muted: #8b9bb4;
+  --fw-border: #1e2230;
+  --fw-border-strong: #2d3348;
+  --fw-card: #111114;
+  --fw-card-hover: #15171e;
+  --fw-code-bg: #0d0e12;
+  --fw-kbd-bg: #1a1c24;
+
+  /* Brand — lighter red for dark backgrounds */
+  --fw-primary: #f87171;
+  --fw-primary-fg: #0a0a0b;
+  --fw-primary-subtle: rgba(248, 113, 113, 0.12);
+
+  /* Shadows on dark */
+  --fw-shadow: 2px 2px 0 rgba(0, 0, 0, 0.4);
+  --fw-shadow-lg: 4px 4px 0 rgba(0, 0, 0, 0.6);
+  --fw-ring: 0 0 0 3px rgba(248, 113, 113, 0.28);
+}
