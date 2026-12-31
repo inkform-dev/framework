@@ -5,26 +5,25 @@
   "description": "PokéAPI Docs — community documentation for the free, open RESTful Pokémon data API.",
   "license": "MIT",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "postbuild": "node scripts/pagefind.mjs",
-    "start": "next start",
-    "typecheck": "tsc --noEmit",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "typecheck": "astro check",
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@inkform/framework": "^0.9.0",
-    "lucide-react": "^0.483.0",
-    "next": "16.4.2",
+    "@inkform/astro": "^0.4.0",
+    "astro": "7.5.5",
+    "cookie": "^2.0.1",
     "react": "19.2.1",
     "react-dom": "19.2.1"
   },
   "devDependencies": {
+    "@astrojs/check": "0.9.12",
     "@playwright/test": "^1.61.1",
-    "@types/node": "^20",
+    "@types/node": "^24",
     "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "pagefind": "^1.5.2",
     "typescript": "^5"
-  }
+  },
+  "type": "module"
 }

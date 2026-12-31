@@ -118,9 +118,9 @@ This repository is an npm workspaces monorepo. Published packages ship to npm; e
 | [`templates/canopy`](./templates/canopy) | `@inkform/theme-canopy` | | Canopy theme |
 | [`templates/shadcn`](./templates/shadcn) | `@inkform/theme-shadcn` | | Shadcn theme |
 | [`templates/galley`](./templates/galley) | `@inkform/theme-galley` | | Galley theme |
-| [`examples/pokeapi-docs`](./examples/pokeapi-docs) | `@inkform/example-pokeapi` | | Full PokéAPI docs site (OpenAPI + e2e tests) |
+| [`examples/pokeapi-docs`](./examples/pokeapi-docs) | `@inkform/example-pokeapi` | | Full PokéAPI docs site, on Astro (OpenAPI + e2e tests) |
 | [`examples/markdown-docs`](./examples/markdown-docs) | `@inkform/example-markdown` | | Markdown/MDX feature reference |
-| [`examples/inkform-docs`](./examples/inkform-docs) | `@inkform/example-inkform-docs` | | This framework's own docs (dogfooded) |
+| [`examples/inkform-docs`](./examples/inkform-docs) | `@inkform/example-inkform-docs` | | This framework's own docs, on Astro (dogfooded) |
 | [`examples/astro-docs`](./examples/astro-docs) | `@inkform/example-astro-docs` | | An Astro host app with docs under `/docs` (Playwright tests) |
 
 ## Develop in this repo

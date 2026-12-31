@@ -1,8 +1,6 @@
-node_modules
-.next
-out
-.env*.local
-.vercel
-*.tsbuildinfo
+dist/
+.astro/
+node_modules/
+test-results/
+playwright-report/
 .DS_Store
-public/_pagefind

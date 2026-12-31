@@ -1,0 +1,6 @@
+/* The fonts astro.config.ts loads. */
+:root {
+  --fw-font: var(--font-sans);
+  --fw-font-heading: var(--font-heading);
+  --fw-mono: var(--font-mono);
+}

@@ -50,9 +50,9 @@ templates/
   galley/             @inkform/theme-galley — warm paper + ink
 
 examples/
-  pokeapi-docs/       Full PokéAPI docs site + Playwright e2e tests
+  pokeapi-docs/       Full PokéAPI docs site (Astro) + Playwright e2e tests
   markdown-docs/      Markdown/MDX feature reference
-  inkform-docs/       This framework's own documentation (dogfooded)
+  inkform-docs/       This framework's own documentation (Astro, dogfooded)
   astro-docs/         An Astro host app using @inkform/astro + Playwright tests
 
 archive/templates/    Legacy themes (aurora, fern, cedar, mono, base, galley)
@@ -71,7 +71,7 @@ development and demos.
 npm install                 # install every workspace + run postinstall prune
 npm run typecheck           # typecheck all packages
 npm test                    # framework + Astro integration unit tests (Vitest)
-npm run build               # next build across every theme + example
+npm run build               # build every theme + example
 npm run build:examples      # build the three demo sites only
 ```
 

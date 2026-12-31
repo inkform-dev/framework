@@ -1,0 +1,12 @@
+---
+import { Font } from 'astro:assets';
+import type { HeadProps } from '@inkform/astro';
+import Head from '@inkform/astro/components/Head.astro';
+
+type Props = HeadProps;
+---
+
+<Head {...Astro.props} />
+<Font cssVariable="--font-sans" />
+<Font cssVariable="--font-heading" />
+<Font cssVariable="--font-mono" />

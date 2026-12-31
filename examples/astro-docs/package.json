@@ -17,7 +17,7 @@
     "@astrojs/node": "11.1.9",
     "@astrojs/react": "7.1.1",
     "@inkform/astro": "^0.4.0",
-    "astro": "7.4.2",
+    "astro": "7.5.5",
     "cookie": "^2.0.1",
     "mermaid": "^12.0.0",
     "react": "19.2.1",
